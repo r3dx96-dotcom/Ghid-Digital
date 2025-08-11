@@ -1,0 +1,308 @@
+
+<!DOCTYPE html>
+
+<html lang="ro">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Ghid Digital Interactiv – Futuristic Style</title>
+<link href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600&amp;display=swap" rel="stylesheet"/>
+<style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Orbitron', sans-serif;
+      background: linear-gradient(to right, #0a0f1e, #0e1a2b);
+      color: #00d4ff;
+      overflow-x: hidden;
+      display: flex;
+    }
+    .side-image {
+      width: 15vw;
+      background-size: cover;
+      background-position: center;
+    }
+    .left {
+      background-image: url('https://images.unsplash.com/photo-1581091012184-5c1b2a8a3f6e');
+    }
+    .right {
+      background-image: url('https://images.unsplash.com/photo-1600267165895-0302e856c7e5');
+    }
+    .content {
+      flex: 1;
+    }
+    header {
+      background: radial-gradient(circle at center, #00d4ff 0%, #002233 100%);
+      text-align: center;
+      padding: 50px 20px;
+      color: white;
+      box-shadow: 0 0 20px #00d4ff;
+    }
+    main {
+      max-width: 1100px;
+      margin: 30px auto;
+      padding: 30px;
+      background: rgba(255, 255, 255, 0.02);
+      border: 1px solid #00d4ff55;
+      border-radius: 10px;
+      box-shadow: 0 0 15px #00d4ff55;
+    }
+    h2, h3 { color: #00d4ff; margin-bottom: 10px; }
+    p, li { color: #aad7ff; font-weight: 300; }
+    .swiper { padding: 20px 0 40px; }
+    .swiper-slide {
+      background: #101d2f;
+      border: 1px solid #00d4ff55;
+      border-radius: 15px;
+      text-align: center;
+      padding: 25px;
+      box-shadow: 0 0 15px #00d4ff33;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+    .swiper-slide:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 0 25px #00d4ffaa;
+    }
+    button {
+      background-color: transparent;
+      color: #00d4ff;
+      border: 2px solid #00d4ff;
+      padding: 10px 25px;
+      border-radius: 50px;
+      margin: 5px;
+      cursor: pointer;
+      font-weight: 600;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      transition: background 0.3s, color 0.3s, transform 0.2s;
+    }
+    button:hover {
+      background: #00d4ff;
+      color: #00111a;
+      transform: scale(1.05);
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #00101a;
+      color: #00d4ff;
+      font-size: 0.9rem;
+      border-top: 1px solid #003344;
+    }
+    a { text-decoration: none; }
+    ol { padding-left: 20px; }
+  </style>
+</head>
+<body>
+<div class="side-image left"></div>
+<div class="content">
+<header>
+<h1>🚀 Ghid Digital – Welcome to the Future</h1>
+</header>
+<main>
+<section>
+<h2>📂 Cataloage și Oferte de Ghiduri Digitale</h2>
+<div class="swiper mySwiper">
+<div class="swiper-wrapper">
+<div class="swiper-slide">
+<h3>📱 Ghid pentru Social Media</h3>
+<p>Strategii moderne de creștere organică online.</p>
+<p><strong>💵 Preț: 25$</strong></p>
+<a href="socialmedia.html"><button>Detalii</button></a>
+<a href="payment-socialmedia.html"><button onclick="alert('Redirect către plată Social Media')">Cumpără acum</button></a>
+</div>
+<div class="swiper-slide">
+<h3>🧠 Ghid de Productivitate</h3>
+<p>Optimizează-ți timpul și munca folosind digital tools.</p>
+<p><strong>💵 Preț: 15$</strong></p>
+<a href="productivitate.html"><button>Detalii</button></a>
+<a href="payment-productivitate.html"><button onclick="alert('Redirect către plată Productivitate')">Cumpără acum</button></a>
+</div>
+<div class="swiper-slide">
+<h3>🎨 Design cu Canva</h3>
+<p>Construiește grafică profesională fără experiență în design.</p>
+<p><strong>💵 Preț: 10$</strong></p>
+<a href="canva.html"><button>Detalii</button></a>
+<a href="payment-canva.html"><button onclick="alert('Redirect către plată Canva')">Cumpără acum</button></a>
+</div>
+<div class="swiper-slide">
+<h3>💼 Freelancing Digital</h3>
+<p>Începe-ți cariera digitală cu ajutor 1:1 personalizat.</p>
+<p><strong>💵 Preț: 80$</strong></p>
+<a href="freelancing.html"><button>Detalii</button></a>
+<a href="payment-freelancing.html"><button onclick="alert('Redirect către plată Freelancing')">Cumpără acum</button></a>
+</div>
+</div>
+<div class="swiper-pagination"></div>
+</div>
+</section>
+<section>
+<h2>🛠️ Cum creezi un ghid digital?</h2>
+<ol>
+<li><strong>Planificare:</strong> înțelege nevoia publicului țintă.</li>
+<li><strong>Structură:</strong> organizează conținutul logic și clar.</li>
+<li><strong>Design:</strong> integrează elemente vizuale atractive și moderne.</li>
+<li><strong>Publicare:</strong> folosește platforme digitale ca Notion, GitBook sau PDF-uri interactive.</li>
+</ol>
+</section>
+</main>
+<footer>
+<p>✨ Creat cu viziune digitală | GhidDigital.ro ©</p>
+</footer>
+</div>
+<div class="side-image right"></div>
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<script>
+  const swiper = new Swiper(".mySwiper", {
+    slidesPerView: 1.2,
+    spaceBetween: 20,
+    loop: true,
+    pagination: {
+      el: ".swiper-pagination",
+      clickable: true,
+    },
+    breakpoints: {
+      768: { slidesPerView: 2.2 },
+      1024: { slidesPerView: 3 }
+    }
+  });
+</script>
+
+<style>
+.blur-active { filter: blur(4px); pointer-events: none; }
+.gd-modal-backdrop, .gd-secondary-backdrop {
+  position: fixed; inset: 0; display: flex; align-items: center; justify-content: center; z-index: 9999;
+}
+.gd-modal-backdrop { background: rgba(0,0,0,0.7); }
+.gd-secondary-backdrop { background: rgba(0,0,0,0.85); }
+.gd-modal, .gd-secondary-modal {
+  width: 92%; max-width: 720px; background: #071225; border: 1px solid #00d4ff55; padding: 24px;
+  border-radius: 12px; box-shadow: 0 10px 50px rgba(0,0,0,0.7); color: #bfefff; max-height: 80vh; overflow-y: auto;
+}
+.gd-modal h3 { margin: 0 0 12px; color: #00e0ff; }
+.gd-checkbox { margin: 10px 0; display: flex; align-items: center; }
+.gd-checkbox input { margin-right: 10px; transform: scale(1.2); }
+.gd-btns { text-align: right; margin-top: 20px; }
+.gd-btns button { background-color: transparent; color: #00d4ff; border: 2px solid #00d4ff;
+  padding: 10px 25px; border-radius: 50px; cursor: pointer; font-weight: 600; letter-spacing: 1px; text-transform: uppercase; }
+.gd-btns button:disabled { opacity: 0.4; cursor: not-allowed; }
+.close-x { position: absolute; top: 10px; right: 20px; font-size: 22px; cursor: pointer; color: #00d4ff; }
+.close-x:hover { color: #fff; }
+</style>
+
+<!-- Pop-up principal -->
+<div id="gd-consent-modal" class="gd-modal-backdrop" style="display:none">
+  <div class="gd-modal">
+    <h3>Bun venit la Ghid Digital</h3>
+    <p>Te rugăm să confirmi că ai citit și ești de acord cu:</p>
+    <div class="gd-checkbox">
+      <input type="checkbox" id="gd-terms">
+      <label for="gd-terms">Accept <a href="#" id="open-terms">Termeni și Condiții</a></label>
+    </div>
+    <div class="gd-checkbox">
+      <input type="checkbox" id="gd-privacy">
+      <label for="gd-privacy">Accept <a href="#" id="open-privacy">Politica de Confidențialitate</a></label>
+    </div>
+    <div class="gd-btns">
+      <button id="gd-accept" disabled>Continuă</button>
+    </div>
+  </div>
+</div>
+
+<!-- Pop-up secundar Termeni -->
+<div id="gd-terms-modal" class="gd-secondary-backdrop" style="display:none;">
+  <div class="gd-secondary-modal" style="position:relative;">
+    <span class="close-x" data-close="gd-terms-modal">✖</span>
+    
+<h2>Termeni și Condiții</h2>
+<p><strong>Ultima actualizare:</strong> 11 august 2025</p>
+<ol>
+<li><strong>Definiții</strong> – „Produs” = ghid digital, material descărcabil, curs sau alt conținut electronic. „Utilizator” = persoana care accesează site-ul.</li>
+<li><strong>Acceptarea Termenilor</strong> – Prin accesarea și utilizarea acestui site, declari că ai citit, înțeles și acceptat integral acești termeni.</li>
+<li><strong>Eligibilitate</strong> – Utilizarea site-ului este permisă doar persoanelor de peste 18 ani sau cu acordul unui părinte/tutore.</li>
+<li><strong>Obligațiile utilizatorului</strong> – Să nu utilizeze site-ul pentru activități ilegale, abuzive, frauduloase sau care pot afecta funcționarea acestuia.</li>
+<li><strong>Contractul de vânzare</strong> – Se consideră încheiat în momentul confirmării plății. Livrarea produsului digital este instantanee prin link de descărcare.</li>
+<li><strong>Prețuri și Plăți</strong> – Prețurile afișate sunt finale. Plățile se fac prin procesatori terți (Stripe, PayPal). Noi nu stocăm datele cardului.</li>
+<li><strong>Politica de Returnare</strong> – NU SE ACORDĂ REFUND pentru produsele digitale deja livrate și descărcate, conform legislației privind conținutul digital.</li>
+<li><strong>Proprietate Intelectuală</strong> – Toate materialele sunt protejate de drepturi de autor. Reproducerea sau distribuirea fără acord scris este interzisă.</li>
+<li><strong>Limitarea răspunderii</strong> – Nu suntem responsabili pentru pierderi indirecte, pierderi de profit sau alte daune rezultate din utilizarea site-ului.</li>
+<li><strong>Forță majoră</strong> – Nu răspundem pentru neexecutarea obligațiilor în caz de evenimente neprevăzute și inevitabile.</li>
+<li><strong>Modificarea Termenilor</strong> – Ne rezervăm dreptul de a modifica acești termeni în orice moment, cu notificarea utilizatorilor.</li>
+<li><strong>Legea aplicabilă</strong> – Acești termeni sunt guvernați de legislația română. Litigiile se soluționează de instanțele competente din România.</li>
+</ol>
+
+    <div class="gd-btns">
+      <button data-close="gd-terms-modal">Închide</button>
+    </div>
+  </div>
+</div>
+
+<!-- Pop-up secundar Confidențialitate -->
+<div id="gd-privacy-modal" class="gd-secondary-backdrop" style="display:none;">
+  <div class="gd-secondary-modal" style="position:relative;">
+    <span class="close-x" data-close="gd-privacy-modal">✖</span>
+    
+<h2>Politica de Confidențialitate</h2>
+<p><strong>Ultima actualizare:</strong> 11 august 2025</p>
+<ol>
+<li><strong>Operatorul de date</strong> – GhidDigital.ro este operatorul datelor colectate prin acest site.</li>
+<li><strong>Date colectate</strong> – Nume, adresă de e-mail, informații de facturare, date tehnice (IP, browser).</li>
+<li><strong>Scopul colectării</strong> – Procesarea comenzilor, livrarea produselor, comunicări comerciale (cu acordul tău) și îmbunătățirea serviciilor.</li>
+<li><strong>Temei legal</strong> – Executarea contractului, consimțământul utilizatorului, obligații legale.</li>
+<li><strong>Cookies</strong> – Folosim cookies pentru funcționalitate și analiză. Poți gestiona setările din browser.</li>
+<li><strong>Divulgarea datelor</strong> – Datele pot fi partajate cu procesatori de plăți, furnizori IT, autorități legale.</li>
+<li><strong>Transfer internațional</strong> – Dacă datele sunt transferate în afara SEE, aplicăm măsuri adecvate de protecție.</li>
+<li><strong>Durata stocării</strong> – Păstrăm datele cât este necesar conform legii.</li>
+<li><strong>Drepturile tale</strong> – Acces, rectificare, ștergere, restricționare, portabilitate, opoziție, retragere consimțământ.</li>
+<li><strong>Securitatea datelor</strong> – Implementăm măsuri tehnice și organizatorice pentru protecție, dar nu putem garanta securitate absolută.</li>
+<li><strong>Modificări</strong> – Putem actualiza această politică; modificările intră în vigoare la publicare.</li>
+</ol>
+
+    <div class="gd-btns">
+      <button data-close="gd-privacy-modal">Închide</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  const key = "gd_consent_checkboxes_v2";
+  const modal = document.getElementById("gd-consent-modal");
+  const accepted = localStorage.getItem(key);
+  const btn = document.getElementById("gd-accept");
+  const cbTerms = document.getElementById("gd-terms");
+  const cbPrivacy = document.getElementById("gd-privacy");
+
+  function checkEnable(){ btn.disabled = !(cbTerms.checked && cbPrivacy.checked); }
+  cbTerms.addEventListener("change", checkEnable);
+  cbPrivacy.addEventListener("change", checkEnable);
+
+  if(!accepted){ setTimeout(()=>{ modal.style.display='flex'; document.body.style.overflow='hidden'; }, 200); }
+  btn.addEventListener("click", function(){
+    localStorage.setItem(key, "yes"); modal.style.display='none'; document.body.style.overflow='auto';
+    
+// Trimite log către server prin PHP
+fetch('log_acceptare.php', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+    body: `termeni=${cbTerms.checked}&politica=${cbPrivacy.checked}`
+});
+
+  });
+
+  function openModal(id){ document.getElementById(id).style.display='flex'; document.querySelector('.content').classList.add('blur-active'); }
+  function closeModal(id){ document.getElementById(id).style.display='none'; document.querySelector('.content').classList.remove('blur-active'); }
+
+  document.getElementById('open-terms').addEventListener('click', function(e){ e.preventDefault(); openModal('gd-terms-modal'); });
+  document.getElementById('open-privacy').addEventListener('click', function(e){ e.preventDefault(); openModal('gd-privacy-modal'); });
+
+  document.querySelectorAll('[data-close]').forEach(btn=>{
+    btn.addEventListener('click', function(){ closeModal(this.getAttribute('data-close')); });
+  });
+})();
+</script>
+
+</body>
+</html>
